@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Personal Portfolio</title>
+    <!-- Font Awesome Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Google Font Link  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <!-- scroll reveal script link -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+  </head>
+  <body>
+    <!-- Loader Spinner -->
+    <div id="preloader">
+      <div class="loader"></div>
+    </div>
+    <!--  Website Content -->
+    <div id="main-content" style="display: none">
+      <header>
+        <div class="container">
+          <h1><a class="logo" href="index.html">Marwen</a></h1>
+          <nav>
+            <ul>
+              <li><a class="active" href="#startt">Home</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+          </nav>
+          <nav class="mobileNav">
+            <ul>
+              <li>
+                <i class="fa-solid fa-house"></i>
+                <a class="active" href="#startt">Home</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-kitchen-set"></i>
+                <a href="#skills">Skills</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-gears"></i>
+                <a href="#services">Services</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-diagram-project"></i>
+                <a href="#projects">Projects</a>
+              </li>
+              <li>
+                <i class="fa-regular fa-address-book"></i>
+                <a href="#testimonials">Testimonials</a>
+              </li>
+            </ul>
+          </nav>
+          <i class="fa-solid fa-bars burger"></i>
+        </div>
+        <div class="moon">
+          <i class="fa-regular fa-moon"></i>
+        </div>
+      </header>
+      <section id="startt" class="landing">
+        <div class="container">
+          <div class="content fade-in-left">
+            <div class="icons">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <i class="fa-brands fa-github"></i>
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div class="intro">
+              <h2>Hi, I'm Marwen</h2>
+              <h3 id="typewriter"></h3>
+              <p>
+                As a front-end developer, I create modern, simple designs with a
+                strong visual identity, tailored to current market trends.
+              </p>
+              <a class="contact" href="">Contact Me</a>
+            </div>
+          </div>
+          <div class="image fade-in-right">
+            <img class="pic-Profil" src="Images/profile-pic.png" alt="" />
+          </div>
+          <div class="popup">
+            <div class="image">
+              <img
+                src="Images/undraw_delivery-address_409g-removebg-preview.png"
+                alt=""
+              />
+            </div>
+            <div class="content">
+              <ul>
+                <li>
+                  <i class="fa-solid fa-square-phone"></i>
+                  ( +216 ) 50 73 61 54
+                </li>
+                <li>
+                  <i class="fa-solid fa-envelope-open"></i> marwen.kr7@gmail.com
+                </li>
+                <li>
+                  <i class="fa-brands fa-github"></i>
+                  <a href="https://github.com/Marwen5555">Github Link</a>
+                </li>
+              </ul>
+            </div>
+            <div class="cancel">X</div>
+          </div>
+        </div>
+        <div class="icon-down">
+          <a href="#skills"
+            >Scroll Down
+            <i class="fa-solid fa-arrow-down fa-bounce"></i>
+          </a>
+        </div>
+        <div class="arrow-top">
+          <a href="#startt">
+            <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </section>
+      <section id="skills" class="skills">
+        <h2 class="main-title">Skills</h2>
+        <div class="container">
+          <div>
+            <i class="fa-brands fa-html5"></i>
+            <span>HTML</span>
+          </div>
+          <div>
+            <i class="fa-brands fa-css3-alt"></i>
+            <span>CSS</span>
+          </div>
+          <div>
+            <i class="fa-brands fa-react"></i>
+            <span>Javascript</span>
+          </div>
+          <div>
+            <svg
+              width="64px"
+              height="64px"
+              viewBox="0 0 32.00 32.00"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="#000000"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="#CCCCCC"
+                stroke-width="1.088"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <title>file_type_tailwind</title>
+                <path
+                  d="M9,13.7q1.4-5.6,7-5.6c5.6,0,6.3,4.2,9.1,4.9q2.8.7,4.9-2.1-1.4,5.6-7,5.6c-5.6,0-6.3-4.2-9.1-4.9Q11.1,10.9,9,13.7ZM2,22.1q1.4-5.6,7-5.6c5.6,0,6.3,4.2,9.1,4.9q2.8.7,4.9-2.1-1.4,5.6-7,5.6c-5.6,0-6.3-4.2-9.1-4.9Q4.1,19.3,2,22.1Z"
+                  style="fill: #003049"
+                ></path>
+              </g>
+            </svg>
+            <span> Tailwind</span>
+          </div>
+          <div>
+            <i class="fa-brands fa-js"></i>
+            <span>React Js</span>
+          </div>
+          <div>
+            <i class="fa-brands fa-square-git"></i>
+            <span>Git</span>
+          </div>
+          <div>
+            <i class="fa-brands fa-github"></i>
+            <span> Github</span>
+          </div>
+        </div>
+      </section>
+      <!-- Services Section -->
+      <section id="services" class="services">
+        <div class="container">
+          <h2 class="main-title">Our Services</h2>
+          <p class="section-subtitle">
+            We provide comprehensive web development solutions to bring your
+            digital vision to life
+          </p>
+          <p class="section-description">
+            From concept to deployment, we deliver high-quality, responsive, and
+            performant websites that drive results
+          </p>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <h3>Landing Pages</h3>
+              <p>
+                Convert visitors into customers with high-converting, responsive
+                landing pages designed to showcase your products and services
+                effectively.
+              </p>
+              <ul class="service-features">
+                <li><i class="fa-solid fa-check"></i> Mobile-First Design</li>
+                <li><i class="fa-solid fa-check"></i> A/B Testing</li>
+                <li><i class="fa-solid fa-check"></i> SEO Optimized</li>
+              </ul>
+              <div class="service-bg"></div>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-gauge-high"></i>
+              </div>
+              <h3>Website Optimization</h3>
+              <p>
+                Boost your site's performance with speed optimization, SEO
+                enhancements, and technical improvements for better user
+                experience and rankings.
+              </p>
+              <ul class="service-features">
+                <li><i class="fa-solid fa-check"></i> Speed Optimization</li>
+                <li><i class="fa-solid fa-check"></i> SEO Enhancement</li>
+                <li><i class="fa-solid fa-check"></i> Performance Audit</li>
+              </ul>
+              <div class="service-bg"></div>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-palette"></i>
+              </div>
+              <h3>Modern Interfaces</h3>
+              <p>
+                Create engaging user experiences with cutting-edge UI/UX design
+                principles, interactive elements, and modern design trends.
+              </p>
+              <ul class="service-features">
+                <li><i class="fa-solid fa-check"></i> Interactive Design</li>
+                <li><i class="fa-solid fa-check"></i> User Experience Focus</li>
+                <li><i class="fa-solid fa-check"></i> Modern Animations</li>
+              </ul>
+              <div class="service-bg"></div>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-mobile-screen"></i>
+              </div>
+              <h3>Responsive Design</h3>
+              <p>
+                Ensure your website looks perfect on all devices with our
+                mobile-first, responsive design approach that adapts to any
+                screen size.
+              </p>
+              <ul class="service-features">
+                <li><i class="fa-solid fa-check"></i> Mobile-First Approach</li>
+                <li><i class="fa-solid fa-check"></i> Cross-Device Testing</li>
+                <li><i class="fa-solid fa-check"></i> Flexible Layouts</li>
+              </ul>
+              <div class="service-bg"></div>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3>Web Applications</h3>
+              <p>
+                Build powerful, scalable web applications with modern frameworks
+                and technologies to solve complex business challenges.
+              </p>
+              <ul class="service-features">
+                <li><i class="fa-solid fa-check"></i> React.js Development</li>
+                <li><i class="fa-solid fa-check"></i> API Integration</li>
+                <li><i class="fa-solid fa-check"></i> Scalable Architecture</li>
+              </ul>
+              <div class="service-bg"></div>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+              </div>
+              <h3>Maintenance & Support</h3>
+              <p>
+                Keep your website running smoothly with ongoing maintenance,
+                security updates, and technical support services.
+              </p>
+              <ul class="service-features">
+                <li><i class="fa-solid fa-check"></i> Regular Updates</li>
+                <li><i class="fa-solid fa-check"></i> Security Monitoring</li>
+                <li><i class="fa-solid fa-check"></i> Technical Support</li>
+              </ul>
+              <div class="service-bg"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="projects">
+        <h2 class="main-title">Latest Projects</h2>
+        <div class="caroussel-container">
+          <div class="container">
+            <div class="project-item">
+              <img src="Images/Specify.png" alt="Specify Project" />
+              <div class="info">
+                <h3>Specify</h3>
+                <a target="_blank" href="https://marwen5555.github.io/Specify/"
+                  >Visit Website</a
+                >
+              </div>
+            </div>
+            <div class="project-item">
+              <img src="Images/Nike Store.png" alt="Nike Store Project" />
+              <div class="info">
+                <h3>Nike Store</h3>
+                <a
+                  target="_blank"
+                  href="https://marwen5555.github.io/Nike-Store/"
+                  >Visit Website</a
+                >
+              </div>
+            </div>
+            <div class="project-item">
+              <img src="Images/Fusebase.png" alt="Fusebase Project" />
+              <div class="info">
+                <h3>Fusebase</h3>
+                <a target="_blank" href="https://marwen5555.github.io/Fusebase/"
+                  >Visit Website</a
+                >
+              </div>
+            </div>
+            <div class="project-item">
+              <img
+                src="Images/Screenshot 2024-12-31 18.26.34.png"
+                alt="Headphones Project"
+              />
+              <div class="info">
+                <h3>Headphones</h3>
+                <a
+                  target="_blank"
+                  href="https://marwen5555.github.io/AudioPhile/"
+                  >Visit Website</a
+                >
+              </div>
+            </div>
+            <div class="project-item">
+              <img
+                src="Images/Screenshot 2024-12-04 14.44.34.png"
+                alt="Haus Project"
+              />
+              <div class="info">
+                <h3>Haus</h3>
+                <a
+                  target="_blank"
+                  href="https://marwen5555.github.io/House-Interior-Design/"
+                  >Visit Website</a
+                >
+              </div>
+            </div>
+            <div class="project-item">
+              <img
+                class="filter"
+                src="Images/Screenshot 2024-12-27 21.44.10.png"
+                alt="Ruul Project"
+              />
+              <div class="info">
+                <h3>Ruul</h3>
+                <a
+                  target="_blank"
+                  href="https://marwen5555.github.io/Ruul-Clone/"
+                  >Visit Website</a
+                >
+              </div>
+            </div>
+            <div class="project-item">
+              <img
+                class="filter"
+                src="Images/Capture d’écran 2025-10-28 200622.png"
+                alt="Cv Builder Pro Project"
+              />
+              <div class="info">
+                <h3>Cv Builder Pro</h3>
+                <a
+                  target="_blank"
+                  href="https://marwen5555.github.io/cv-builder/"
+                  >Visit Website</a
+                >
+              </div>
+            </div>
+          </div>
+          <button class="prev" onclick="moveCarousel(-1)">&#10094;</button>
+          <button class="next" onclick="moveCarousel(1)">&#10095;</button>
+          <div class="carousel-indicators">
+            <!-- Indicators will be generated by JavaScript -->
+          </div>
+        </div>
+      </section>
+      <section id="testimonials" class="testimonials">
+        <h2 class="main-title">Testimonials</h2>
+        <div class="container">
+          <div class="testimonials-wrapper">
+            <div class="testimonial-item active">
+              <div class="profil">
+                <img src="Images/profile-pic-1.jpg" alt="" />
+                <p>Mouhamed Ali</p>
+                <span>Designer</span>
+              </div>
+              <p class="content">
+                It was fantastic to work with—responsive, detail-oriented, and
+                genuinely invested in delivering a high-quality website. Our new
+                site not only looks amazing but also improved our SEO and lead
+                generation.
+              </p>
+            </div>
+            <div class="testimonial-item">
+              <div class="profil">
+                <img src="Images/profile-pic-2.jpg" alt="" />
+                <p>Sarra Soltani</p>
+                <span>Doctor</span>
+              </div>
+              <p class="content">
+                I couldn't be happier with the website [Your Name/Company] built
+                for my business. It looks professional, loads fast, and works
+                perfectly on mobile. I've already seen an increase in customer
+                inquiries since the launch!"
+              </p>
+            </div>
+            <div class="testimonial-item">
+              <div class="profil">
+                <img src="Images/profile-pic-3.jpg" alt="" />
+                <p>Ahmed Ben Rjab</p>
+                <span>Laywer</span>
+              </div>
+              <p class="content">
+                Thanks to you, we increased our website traffic by 120% in just
+                three months. Their expertise in digital strategy is unmatched,
+                and they're always available when we need them
+              </p>
+            </div>
+            <div class="testimonial-item">
+              <div class="profil">
+                <img src="Images/profile-pic-4.jpg" alt="" />
+                <p>Sami Hlel</p>
+                <span>Musician</span>
+              </div>
+              <p class="content">
+                I can't say enough good things about [Your Company Name]! From
+                start to finish, the process was smooth and stress-free. They
+                truly listened to what I needed and delivered even better than I
+                imagined."
+              </p>
+            </div>
+          </div>
+          <div class="bullets">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <div class="container">
+          <div class="newsletter">
+            <div>
+              <h4>SUBSCRIBE TO GET THE LATEST NEWS ABOUT US</h4>
+              <p>
+                We recommend you to subscribe to our newspaper. Enter your email
+                to get our daily updates about us
+              </p>
+            </div>
+            <form action="">
+              <input type="email" placeholder="Enter Your Email" />
+              <button class="btn-sub">Subscribe</button>
+            </form>
+          </div>
+          <div class="copyright">
+            <div>
+              <a class="special" href="">Marwen</a>
+              <p>Copyright © 2024 Web Design Mastery. All rights reserved.</p>
+            </div>
+            <div>
+              <a href="">Home</a>
+              <a href="">About</a>
+              <a href="">Skills </a>
+              <a href="">Contact </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
